@@ -1,0 +1,4 @@
+# Copiar a backend.hcl (no se versiona):  terraform init -backend-config=backend.hcl
+bucket  = "clinical-ann-tfstate-<ACCOUNT_ID>"
+region  = "us-east-2"
+profile = "clinical-mlops"

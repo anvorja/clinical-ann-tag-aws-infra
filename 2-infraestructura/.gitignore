@@ -1,0 +1,32 @@
+# Terraform
+.terraform/
+.build/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.lock.info
+
+# Variables con valores reales (correos, IDs): sólo se versiona el .example
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Editores / SO
+.vscode/*
+.idea
+.DS_Store
+
+# Configuración del backend con IDs reales
+backend.hcl

@@ -1,0 +1,5 @@
+# Copiar a terraform.tfvars (no se versiona) y completar.
+account_id  = ""
+alert_email = ""
+
+# api_min_count = 1   # encender la API cuando la imagen esté en ECR

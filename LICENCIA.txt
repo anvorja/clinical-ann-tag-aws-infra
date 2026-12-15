@@ -1,0 +1,5 @@
+Copyright (c) 2026 Borja Carlos Andrés. Todos los derechos reservados.
+
+Este material (documentación, diagramas, infraestructura como código, scripts, capturas y vídeos) se entrega exclusivamente para su evaluación académica en el curso correspondiente.
+
+No se concede licencia para copiarlo, modificarlo, redistribuirlo, publicarlo ni usarlo con otros fines sin autorización escrita del autor.
